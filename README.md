@@ -73,7 +73,7 @@ Hotel-Management-System/
 ## 📷 Preview
 
 (Main menu on running the program:)
-
+ 
 ```
 *************
 * MAIN MENU *
